@@ -13,6 +13,14 @@ When you add (or rename/remove) an agent, ALL of these must stay in sync — mis
 
 Bump the relevant `version` fields in `marketplace.json` when changing a released agent so installs pick up the change.
 
+## Shipping a skill
+
+Some agents ship a skill (`plugins/<char>/skills/<name>/SKILL.md` + optional `references/`). Keep these in sync or it won't load:
+
+- **Declare it on the bundle.** Add the skill dir to the full-roster `the-agency` entry's `skills` array in `marketplace.json` (e.g. `"skills": ["./plugins/red/skills/"]`). The standalone plugin auto-scans its own `skills/`; the bundle does **not** — miss this and the skill silently fails to load for bundle installs.
+- **Body flavorless and deferring to the agent's voice; bulky reference in `references/`** (progressive disclosure).
+- Bump versions, `claude plugin validate .`. Reference implementation: `red:writing`.
+
 ## Rules that don't bend
 
 - **Fictional characters only.** No real people, living or dead — and no lightly-renamed biopic stand-ins. See `CONTRIBUTING.md` for why.
