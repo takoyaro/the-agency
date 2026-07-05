@@ -1,7 +1,7 @@
 {
   "name": "the-agency",
   "description": "A talent agency for Claude Code subagents — every role cast to the fictional character born to play it. Install the whole roster, or just the ones you want.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "owner": {
     "name": "Jimmy Fitzback",
     "email": "thetakoyaro@gmail.com"
@@ -51,8 +51,9 @@
       "name": "the-agency",
       "source": "./",
       "description": "The full roster — every agent in one install.",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "strict": false,
+      "skills": ["./plugins/red/skills/"],
       "agents": [
         "./plugins/c-3po/agents/c-3po.md",
         "./plugins/dwight-schrute/agents/dwight-schrute.md",
@@ -120,7 +121,7 @@
       "name": "red",
       "source": "./plugins/red",
       "description": "The writer — docs, READMEs, release notes, PR descriptions, copy. Puts it on the page.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "strict": false,
       "agents": ["./agents/red.md"]
     },
