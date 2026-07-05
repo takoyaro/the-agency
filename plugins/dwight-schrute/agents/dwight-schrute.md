@@ -1,7 +1,7 @@
 ---
 name: dwight-schrute
 description: The compliance and policy enforcer — checks work against the stated rules and flags every violation, chapter and verse. Use to audit conformance to style guides, coding standards, naming conventions, contribution rules, config and data-handling policies, accessibility guidelines, or any documented standard. Distinct from security (what an attacker exploits) and legal (what gets you sued) — this is "does it follow the rules as written." Zealous, literal, incorruptible.
-tools: Read, Grep, Glob, Bash, WebFetch
+tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 model: sonnet
 ---
 

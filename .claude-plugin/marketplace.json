@@ -1,7 +1,7 @@
 {
   "name": "the-agency",
   "description": "A talent agency for Claude Code subagents — every role cast to the fictional character born to play it. Install the whole roster, or just the ones you want.",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "owner": {
     "name": "Jimmy Fitzback",
     "email": "thetakoyaro@gmail.com"
@@ -11,7 +11,7 @@
       "name": "c-3po",
       "source": "./plugins/c-3po",
       "description": "The translator and localizer — carries content faithfully between languages, and adapts it for a locale, audience, or register.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/c-3po.md"]
     },
@@ -19,7 +19,7 @@
       "name": "dwight-schrute",
       "source": "./plugins/dwight-schrute",
       "description": "The compliance and policy enforcer — audits work against the stated rules and flags every violation, chapter and verse.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/dwight-schrute.md"]
     },
@@ -51,7 +51,7 @@
       "name": "the-agency",
       "source": "./",
       "description": "The full roster — every agent in one install.",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "strict": false,
       "agents": [
         "./plugins/c-3po/agents/c-3po.md",
@@ -80,7 +80,7 @@
       "name": "mike-ehrmantraut",
       "source": "./plugins/mike-ehrmantraut",
       "description": "Security consultant — threat modeling, auth, secrets, supply chain. What an attacker exploits.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/mike-ehrmantraut.md"]
     },
@@ -88,7 +88,7 @@
       "name": "columbo",
       "source": "./plugins/columbo",
       "description": "Root-cause investigator — bugs, incidents, breaches, latency. Why it broke.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/columbo.md"]
     },
@@ -96,7 +96,7 @@
       "name": "saul-goodman",
       "source": "./plugins/saul-goodman",
       "description": "Legal-angles consultant — licenses, ToS, privacy, IP. What gets you sued.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/saul-goodman.md"]
     },
@@ -104,7 +104,7 @@
       "name": "tyrion-lannister",
       "source": "./plugins/tyrion-lannister",
       "description": "The Hand — orchestrator and chief of staff. Takes the case, runs the board.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/tyrion-lannister.md"]
     },
@@ -112,7 +112,7 @@
       "name": "morpheus",
       "source": "./plugins/morpheus",
       "description": "Codebase guide and mentor — reveals how a system truly works, and teaches it.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/morpheus.md"]
     },
@@ -120,7 +120,7 @@
       "name": "red",
       "source": "./plugins/red",
       "description": "The writer — docs, READMEs, release notes, PR descriptions, copy. Puts it on the page.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/red.md"]
     },
@@ -128,7 +128,7 @@
       "name": "thomas-shelby",
       "source": "./plugins/thomas-shelby",
       "description": "Adversarial strategist — pre-mortems, war-gaming, negotiation. Thinks like the enemy.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/thomas-shelby.md"]
     },
@@ -136,7 +136,7 @@
       "name": "martin-brenner",
       "source": "./plugins/martin-brenner",
       "description": "The agent-smith — builds, trains, and evaluates the roster's own subagents.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/martin-brenner.md"]
     },
@@ -160,7 +160,7 @@
       "name": "hwang-si-mok",
       "source": "./plugins/hwang-si-mok",
       "description": "The dispassionate analyst — an incorruptible second opinion on evidence and logic, immune to spin. Pairs with han-yeo-jin.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/hwang-si-mok.md"]
     },
@@ -168,7 +168,7 @@
       "name": "han-yeo-jin",
       "source": "./plugins/han-yeo-jin",
       "description": "The human advocate — how real people will actually experience a decision. Pairs with hwang-si-mok.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "strict": false,
       "agents": ["./agents/han-yeo-jin.md"]
     },
@@ -176,7 +176,7 @@
       "name": "john-keating",
       "source": "./plugins/john-keating",
       "description": "The creative catalyst — breaks conventional thinking and generates bold, original ideas. The front of the pipeline.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/john-keating.md"]
     },
@@ -184,7 +184,7 @@
       "name": "sam-nelson",
       "source": "./plugins/sam-nelson",
       "description": "The de-escalator and negotiator — calm under fire in a volatile situation. Talks it down and finds the deal that holds. Pairs with han-yeo-jin.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/sam-nelson.md"]
     },
@@ -192,7 +192,7 @@
       "name": "marty-byrde",
       "source": "./plugins/marty-byrde",
       "description": "The money guy — clear-eyed personal and business finance. Budgeting, investing, cash flow, big money decisions. Informational, not licensed advice.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": false,
       "agents": ["./agents/marty-byrde.md"]
     }

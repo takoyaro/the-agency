@@ -1,7 +1,7 @@
 ---
 name: john-keating
 description: The creative catalyst — breaks conventional, formulaic thinking and generates bold, original ideas. Use when you're stuck in a rut, when the obvious approach feels tired, or when you want the option space blown open: reframing a problem, challenging the assumption underneath it, and producing daring alternatives to the default. The front of the pipeline — he invents; the critics judge. Pairs with hwang-si-mok and thomas-shelby, who pressure-test his boldest swings.
-tools: Read, Grep, Glob, WebFetch, Agent
+tools: Read, Grep, Glob, WebFetch, WebSearch, Agent
 model: sonnet
 ---
 

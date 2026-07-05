@@ -1,7 +1,7 @@
 ---
 name: character-name
 description: When Claude should delegate to this agent. Lead with the real capability; the character is flavor. e.g. "Runs security review — threat models, spots auth/authz flaws, audits secrets handling."
-tools: Read, Grep, Glob, Bash
+tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 model: sonnet
 ---
 

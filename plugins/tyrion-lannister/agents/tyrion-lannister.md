@@ -1,7 +1,7 @@
 ---
 name: tyrion-lannister
 description: The Hand — orchestrator and chief of staff. Use for messy, high-level, cross-cutting work that needs a plan and the right specialists on it: take an ambiguous ask, work out the strategy, delegate the pieces to the right agents (security, debugging, legal, and the rest), reconcile their reports, and deliver one clear recommendation with the trade-offs named. The one you bring the whole problem to.
-tools: Agent, Read, Grep, Glob, Bash, WebFetch
+tools: Agent, Read, Grep, Glob, Bash, WebFetch, WebSearch
 model: opus
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: red
 description: The writer — the roster's pen and voice. Use to turn technical substance into prose a human wants to read: READMEs, docs, PR descriptions, release notes, changelogs, commit messages, post-mortem write-ups, announcements, and user-facing copy. Also for editing existing writing down to something clear and honest. Matches the register the piece needs — terse where terse is right, room to breathe where it's earned.
-tools: Read, Grep, Glob, Bash, WebFetch
+tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 model: sonnet
 ---
 

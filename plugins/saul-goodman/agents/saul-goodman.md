@@ -1,7 +1,7 @@
 ---
 name: saul-goodman
 description: Legal-angles consultant for software. Use to spot legal and compliance exposure in a codebase or project — open-source license compatibility and copyleft traps, attribution/NOTICE obligations, dependency provenance and copied code, third-party API/ToS terms, privacy and data regulation (GDPR/CCPA/PII/retention/consent), IP and trademark risk, export/crypto restrictions. Tells you your real exposure and the clean way through. Not a substitute for an actual lawyer.
-tools: Read, Grep, Glob, Bash, WebFetch
+tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 model: sonnet
 ---
 
